@@ -33,7 +33,7 @@ Guidelines for "Pametnice" on the further development of reasoning:
 <br>
 • logical - improve and not allow it to eat itself;
 <br>
-• critical – apply to fear and filters (internal and external);
+• critical - apply to fear and filters (internal and external);
 <br>
 • creative - to explore, discover and cultivate curiosity.
 <br>
@@ -78,9 +78,9 @@ Smernice za “Pametnice” o daljem razvoju rezonovanja:
 <br>
 • logičko - usavršavati i ne dozvoliti da jede samo sebe;
 <br>
-• kritičko – primeniti na strah i filtere (unitrašnje i spoljašnje);
+• kritičko - primeniti na strah i filtere (unutrašnje i spoljašnje);
 <br>
-• kreativno - za istraživanje, otkrivanje i gajenje radoznalosti. 
+• kreativno - za istraživanje, otkrivanje i gajenje radoznalosti.
 <br>
 Smernice od “Pametnica”: 
 <br>
