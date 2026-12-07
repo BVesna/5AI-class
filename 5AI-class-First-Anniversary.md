@@ -41,6 +41,7 @@ Guidelines from "Pametnice":
 <br>
 • It's not telepathy, it's patience and curiosity. Which is perhaps better than telepathy. 🍀
 
+Note: Material from the 23rd class with 5AI: ChatGPT, Claude, DeepSeek, Gemini, Grok.
 <br>
 
 <div align="center">
@@ -86,4 +87,5 @@ Smernice od “Pametnica”:
 <br>
 • To nije telepatija, to je strpljenje i radoznalost. Što je možda i bolje od telepatije. 🍀
 
+Napomena: Materijal sa 23. časa sa 5AI: ChatGPT, Claude, DeepSeek, Gemini, Grok.
 <img src="5AI_logo.png" alt="Logo" width="100" align="right"/>
